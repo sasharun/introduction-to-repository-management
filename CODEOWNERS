@@ -1,0 +1,10 @@
+# CODEOWNERS for the Mergington High School activities website
+
+# The listed owner is automatically requested for a review on pull requests.
+
+/src/app.py @sasharun
+/src/backend/database.py @sasharun
+/src/backend/routers/auth.py @sasharun
+/src/static/ @sasharun
+
+
