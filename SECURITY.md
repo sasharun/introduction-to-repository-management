@@ -1,14 +1,21 @@
-# Mergington High School Security Policy
+# Security Policy
+
+## Supported Versions
+
+Use this section to tell people about which versions of your project are
+currently being supported with security updates.
+
+| Version | Supported          |
+| ------- | ------------------ |
+| 5.1.x   | :white_check_mark: |
+| 5.0.x   | :x:                |
+| 4.0.x   | :white_check_mark: |
+| < 4.0   | :x:                |
 
 ## Reporting a Vulnerability
 
-At Mergington High, we take the security of our Extra-Curricular Activities website seriously, especially since it contains student information. If you discover a security vulnerability, please:
+Use this section to tell people how to report a vulnerability.
 
-1. **Do not** create an issue, disclose it publicly, or discuss it with other teachers/students.
-2. Click the **Security** tab, then **Report a vulnerability**.
-3. Fill out the form with a description, steps to reproduce, potential impact, and suggested fix.
-4. Email the IT Club faculty advisor at techsupport@mergingtonhigh.example.edu.
-
-
-
-
+Tell them where to go, how often they can expect to get an update on a
+reported vulnerability, what to expect if the vulnerability is accepted or
+declined, etc.
